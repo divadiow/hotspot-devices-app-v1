@@ -24,7 +24,7 @@ jobs:
         run: |
           cat .bootstrap/source.part.* | base64 --decode > /tmp/hotspot-source.zip
           unzip -o /tmp/hotspot-source.zip -d .
-          rm -rf .bootstrap .github/workflows/import-project.yml
+          rm -rf .bootstrap .github/workflows/import-project.yml .github/workflows/build.yml
 
       - name: Verify no private key material is present
         run: |
